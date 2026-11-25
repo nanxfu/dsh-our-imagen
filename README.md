@@ -13,7 +13,10 @@
 [![GitHub Stars](https://img.shields.io/github/stars/nanxfu/dsh-our-imagen?style=flat-square)](https://github.com/nanxfu/dsh-our-imagen)
 <a href="https://linux.do/"><img src="https://img.shields.io/badge/LINUX%20DO-社区友链-555?style=flat-square" alt="LINUX DO" /></a>
 
-> **当前处于 Preview 阶段**：默认内置 Kaggle 免费双卡 GPU 驱动，Colab 驱动已接入（大显存模型仅 Colab 可用），本地 GPU 与自建 Worker 支持在规划中。
+> 默认内置 Kaggle 免费双卡 GPU 驱动，Colab 驱动已接入（大显存模型仅 Colab 可用），本地 GPU 与自建 Worker 支持在规划中。
+
+> 受限于DSH插件形式，随着功能的完善已经逐渐无法支撑太多特性。故本仓库停止更新维护，若想体验更完善的功能可以移步至：https://github.com/nanxfu/aigc-studio。此外此插件仍可正常使用
+
 
 [快速上手](#三步上手) · [算力后端](#算力后端支持) · [核心功能](#核心功能) · [模型示例](#模型示例) · [常见问答](#常见问答) · [开发与测试](#开发与测试) · [English](README.en.md)
 
